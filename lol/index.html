@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Encuentra a tu tatuador ideal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<script>
+  // Animaciones para las tarjetas
+  ScrollReveal().reveal('.card', {
+    delay: 200,
+    distance: '40px',
+    duration: 800,
+    origin: 'bottom',
+    easing: 'ease-in-out',
+    interval: 100
+  });
+
+  // Validación en tiempo real del email
+  const emailInput = document.querySelector('input[type="email"]');
+  if (emailInput) {
+    emailInput.addEventListener('input', () => {
+      if (!emailInput.validity.valid) {
+        emailInput.style.borderColor = 'red';
+      } else {
+        emailInput.style.borderColor = 'green';
+      }
+    });
+  }
+</script>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Encuentra a tu tatuador ideal!</h1>
+      <p>Explora estilos, artistas, precios, ubicación y más!</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="signup">
+      <h2>Registrate y comienza a explorar</h2>
+
+      <button class="google-btn">Inicia sesión con Google</button>
+
+      <div class="divider"><span>O usa tu correo electrónico</span></div>
+
+      <form>
+        <div class="form-group">
+          <input type="text" placeholder="Tu nombre" required>
+          <input type="text" placeholder="Tu apellido" required>
+        </div>
+
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="password" placeholder="Contraseña" required>
+        <p class="password-note">Usa al menos una letra, un número y 7 caracteres.</p>
+
+        <button type="submit" class="submit-btn">Registrarse</button>
+      </form>
+    </section>
+
+    <nav class="main-nav">
+      <input type="text" placeholder="Buscar..." class="search-bar">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Tatuadores</a></li>
+        <li><a href="#">Estilo</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Logo</a></li> 
+      </ul>
+    </nav>
+
+    <section class="artistas">
+      <h2>Artistas Destacados</h2>
+      <div class="grid">
+        <div class="card">Artista 1</div>
+        <div class="card">Artista 2</div>
+        <div class="card">Artista 3</div>
+      </div>
+<br>
+    <div class="boton-centro">
+     <!-- Botón para ir a otra página -->
+  <a href="tatuadores.html">
+    <button>Ver todos los tatuadores</button>
+  </a>
+    </div>  
+    </section>
+
+    <section class="estilos">
+      <h2>Estilos de Tatuajes</h2>
+      <div class="tags">
+        <span>Tradicional</span>
+        <span>Realismo</span>
+        <span>Minimalismo</span>
+        <span>Animado</span>
+      </div>
+    </section>
+
+    <section class="comentarios">
+      <h2>Comentarios</h2>
+      <p>Aquí aparecerán opiniones de nuestros usuarios sobre los tatuadores.</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
